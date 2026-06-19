@@ -1,0 +1,28 @@
+# Java
+/target/
+*.class
+*.jar
+*.war
+
+# Maven
+/.mvn/
+/.settings/
+dependency-reduced-pom.xml
+
+# IntelliJ
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# Node
+/frontend/node_modules/
+/frontend/dist/
+
+# Storage and generated files
+/backend/storage/
+/*.log

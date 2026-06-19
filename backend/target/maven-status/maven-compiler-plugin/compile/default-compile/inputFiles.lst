@@ -1,0 +1,14 @@
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/Application.java
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/config/VideoCompressorProperties.java
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/config/WebConfig.java
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/controller/ActuatorFallbackController.java
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/controller/HomeController.java
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/controller/VideoController.java
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/dto/CompressResponse.java
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/dto/CompressionStatus.java
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/dto/VideoMetadata.java
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/exception/CompressionException.java
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/exception/FileValidationException.java
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/exception/GlobalExceptionHandler.java
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/service/VideoCompressionService.java
+/Users/matth5/Desktop/compression/backend/src/main/java/com/example/videocompressor/service/impl/VideoCompressionServiceImpl.java

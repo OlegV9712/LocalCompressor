@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+spring:
+  servlet:
+    multipart:
+      # Increase multipart limits to support large uploads (e.g. 3GB)
+      max-file-size: 3GB
+      max-request-size: 3GB
+
+videocompressor:
+  storage-location: storage
+  crf: 23
+  resolution: "" # e.g. 1280x720
+  bitrate: 1000k
+  max-file-size-mb: 3072
+
+logging:
+  level:
+    root: INFO
+    com.example.videocompressor: DEBUG
